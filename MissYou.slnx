@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+  </Configurations>
+  <Project Path="CodingAgentTui/CodingAgentTui.csproj" />
+  <Project Path="CodingAgentTui.Tests/CodingAgentTui.Tests.csproj" />
+</Solution>
